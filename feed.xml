@@ -16,6 +16,28 @@
     <itunes:image href="https://marco449994.github.io/cover.jpg"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cuántica desde cero — Episodio 15: Noticias de ciencia de diciembre: attosegundos, cuántica e inteligencia artificial</title>
+      <description>Lil y Javier Santaolalla repasan desde cero las noticias de ciencia de noviembre: un cronómetro de attosegundos, la retrodicción cuántica, la inteligencia artificial que diseña circuitos cuánticos, un material que responde a la luz, el calor y un arañazo, una nave de carga camino de la Estación Espacial Internacional y una propuesta de gravedad cuántica</description>
+      <pubDate>Tue, 01 Dec 2026 06:13:18 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1391022034101035/8873e746-34a8-4041-af57-cbab303996ba/ep-9fad4492-b592-4e1a-8d71-0744d0337ac6.mp3" length="11821950" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-9fad4492-b592-4e1a-8d71-0744d0337ac6</guid>
+      <itunes:duration>24:35</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cuántica desde cero — Episodio 14: Las reacciones químicas: cómo se transforman las sustancias</title>
+      <description>Lil y Antoine Lavoisier explican desde cero qué es una reacción química, la ley de conservación de la masa, cómo se ajustan las ecuaciones, los tipos de reacción y el papel de la energía y los catalizadores</description>
+      <pubDate>Mon, 30 Nov 2026 06:07:35 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1391022034101035/8873e746-34a8-4041-af57-cbab303996ba/ep-b6bab8e0-97a9-4df4-a300-c7ab4dcb8319.mp3" length="8928510" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-b6bab8e0-97a9-4df4-a300-c7ab4dcb8319</guid>
+      <itunes:duration>18:33</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cuántica desde cero — Episodio 13: Los estados de la materia: sólido, líquido, gas y plasma</title>
       <description>Lil y Anders Celsius explican desde cero los estados de la materia, sólido, líquido, gas y plasma, los cambios de estado, el calor latente y por qué el hielo flota</description>
       <pubDate>Fri, 27 Nov 2026 06:10:46 +0000</pubDate>
