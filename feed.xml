@@ -16,6 +16,17 @@
     <itunes:image href="https://marco449994.github.io/cover.jpg"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cuántica desde cero — Episodio 18: El magnetismo desde cero: por qué una brújula apunta al norte y por qué la Tierra es un imán gigante</title>
+      <description>Lil y William Gilbert explican desde cero qué es un imán, qué es un campo magnético, por qué los polos se atraen y se repelen, cómo funciona una brújula y por qué la Tierra se comporta como un imán gigante</description>
+      <pubDate>Fri, 04 Dec 2026 06:06:48 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1391022034101035/8873e746-34a8-4041-af57-cbab303996ba/ep-9612b5e7-7449-4aa2-ad33-95b7fcbccf68.mp3" length="18756517" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-9612b5e7-7449-4aa2-ad33-95b7fcbccf68</guid>
+      <itunes:duration>39:04</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cuántica desde cero — Episodio 17: La electricidad desde cero: qué es una corriente y por qué un cable se calienta</title>
       <description>Lil y Michael Faraday explican desde cero qué es la carga eléctrica, qué es una corriente, qué miden el voltio, el amperio y el ohmio, por qué un cable se calienta al pasar corriente y cómo Faraday convirtió electricidad en movimiento y movimiento en electricidad</description>
       <pubDate>Thu, 03 Dec 2026 06:05:38 +0000</pubDate>
