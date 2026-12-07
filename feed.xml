@@ -16,6 +16,17 @@
     <itunes:image href="https://marco449994.github.io/cover.jpg"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cuántica desde cero — Episodio 19: Las ondas electromagnéticas: la luz, la radio y el wifi son lo mismo</title>
+      <description>Lil y James Clerk Maxwell explican desde cero qué es una onda electromagnética, por qué la luz es electricidad y magnetismo viajando, qué es el espectro electromagnético y cómo Heinrich Hertz lo demostró en 1887</description>
+      <pubDate>Mon, 07 Dec 2026 06:05:28 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1391022034101035/8873e746-34a8-4041-af57-cbab303996ba/ep-8d12cf66-a93c-4f3d-aad7-6f6b0eb67c44.mp3" length="14530878" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-8d12cf66-a93c-4f3d-aad7-6f6b0eb67c44</guid>
+      <itunes:duration>30:13</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cuántica desde cero — Episodio 18: El magnetismo desde cero: por qué una brújula apunta al norte y por qué la Tierra es un imán gigante</title>
       <description>Lil y William Gilbert explican desde cero qué es un imán, qué es un campo magnético, por qué los polos se atraen y se repelen, cómo funciona una brújula y por qué la Tierra se comporta como un imán gigante</description>
       <pubDate>Fri, 04 Dec 2026 06:06:48 +0000</pubDate>
