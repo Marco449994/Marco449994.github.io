@@ -16,6 +16,17 @@
     <itunes:image href="https://marco449994.github.io/cover.jpg"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cuántica desde cero — Episodio 20: El efecto fotoeléctrico y el fotón: la luz también es una partícula</title>
+      <description>Lil y Albert Einstein explican desde cero el efecto fotoeléctrico: por qué la luz arranca electrones de los metales solo si tiene la frecuencia adecuada, qué es un fotón y por qué este experimento ganó el Nobel de Einstein</description>
+      <pubDate>Tue, 08 Dec 2026 06:06:35 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1391022034101035/8873e746-34a8-4041-af57-cbab303996ba/ep-4635a5e6-5273-4690-9663-57aab88397cb.mp3" length="13581438" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-4635a5e6-5273-4690-9663-57aab88397cb</guid>
+      <itunes:duration>28:15</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cuántica desde cero — Episodio 19: Las ondas electromagnéticas: la luz, la radio y el wifi son lo mismo</title>
       <description>Lil y James Clerk Maxwell explican desde cero qué es una onda electromagnética, por qué la luz es electricidad y magnetismo viajando, qué es el espectro electromagnético y cómo Heinrich Hertz lo demostró en 1887</description>
       <pubDate>Mon, 07 Dec 2026 06:05:28 +0000</pubDate>
