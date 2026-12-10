@@ -16,6 +16,17 @@
     <itunes:image href="https://marco449994.github.io/cover.jpg"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cuántica desde cero — Episodio 22: La relatividad general: la gravedad es la curvatura del espacio-tiempo</title>
+      <description>Lil y Albert Einstein explican desde cero la relatividad general: por qué la gravedad no es una fuerza sino la curvatura del espacio-tiempo, cómo se comprobó con Mercurio y un eclipse, y qué predijo sobre agujeros negros y ondas gravitatorias</description>
+      <pubDate>Thu, 10 Dec 2026 06:03:58 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1391022034101035/8873e746-34a8-4041-af57-cbab303996ba/ep-ba45ebbc-a885-4e36-90ed-5276e26071c5.mp3" length="14479998" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-ba45ebbc-a885-4e36-90ed-5276e26071c5</guid>
+      <itunes:duration>30:07</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cuántica desde cero — Episodio 21: La relatividad especial: por qué la velocidad de la luz es la misma para todo el mundo</title>
       <description>Lil y Albert Einstein explican desde cero la relatividad especial: por qué la velocidad de la luz es la misma para todo el mundo, por qué los relojes en movimiento atrasan, por qué las distancias se acortan y qué significa E igual a eme por ce al cuadrado</description>
       <pubDate>Wed, 09 Dec 2026 06:41:35 +0000</pubDate>
