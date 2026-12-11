@@ -16,6 +16,17 @@
     <itunes:image href="https://marco449994.github.io/cover.jpg"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cuántica desde cero — Episodio 23: La doble rendija: el experimento que contiene el misterio cuántico</title>
+      <description>Lil y Richard Feynman explican desde cero el experimento de la doble rendija: por qué electrones que llegan de uno en uno forman franjas de interferencia, qué son las amplitudes de probabilidad, por qué un detector de camino borra las franjas sin que la conciencia tenga nada que ver, y cómo moléculas de casi dos mil átomos también interfieren</description>
+      <pubDate>Fri, 11 Dec 2026 06:02:52 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1391022034101035/8873e746-34a8-4041-af57-cbab303996ba/ep-03da6c1c-3098-42b7-a89c-4ad487384cea.mp3" length="15540222" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-03da6c1c-3098-42b7-a89c-4ad487384cea</guid>
+      <itunes:duration>32:20</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cuántica desde cero — Episodio 22: La relatividad general: la gravedad es la curvatura del espacio-tiempo</title>
       <description>Lil y Albert Einstein explican desde cero la relatividad general: por qué la gravedad no es una fuerza sino la curvatura del espacio-tiempo, cómo se comprobó con Mercurio y un eclipse, y qué predijo sobre agujeros negros y ondas gravitatorias</description>
       <pubDate>Thu, 10 Dec 2026 06:03:58 +0000</pubDate>
