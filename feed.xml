@@ -16,6 +16,17 @@
     <itunes:image href="https://marco449994.github.io/cover.jpg"/>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Cuántica desde cero — Episodio 26: La ecuación de Schrödinger: la ley que gobierna la onda cuántica</title>
+      <description>Lil y Erwin Schrödinger explican desde cero su ecuación de 1926: qué es la función de onda psi, por qué su cuadrado da probabilidades, cómo la energía manda su evolución, de dónde salen los niveles cuantizados y los orbitales, y qué quiso decir de verdad con el gato.</description>
+      <pubDate>Wed, 16 Dec 2026 06:07:38 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1391022034101035/8873e746-34a8-4041-af57-cbab303996ba/ep-44d59e7e-a7d7-47c6-ae58-62dbf1769dd1.mp3" length="15291044" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-44d59e7e-a7d7-47c6-ae58-62dbf1769dd1</guid>
+      <itunes:duration>31:48</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Cuántica desde cero — Episodio 25: El efecto túnel: atravesar paredes sin romperlas</title>
       <description>Lil y George Gamow explican desde cero el efecto túnel cuántico: cómo una partícula puede aparecer al otro lado de una barrera que no puede saltar, por qué eso explica la desintegración alfa y la luz del Sol, y cómo se usa en el microscopio que ve átomos y en la memoria del móvil.</description>
       <pubDate>Tue, 15 Dec 2026 06:08:33 +0000</pubDate>
